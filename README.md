@@ -1,4 +1,4 @@
-# Portfólio — Pedro Santos Souza
+# Portfólio - Pedro Santos Souza
 
 Repositório do meu site pessoal, onde reúno meus projetos principais, tecnologias que utilizo e formas de contato.
 
